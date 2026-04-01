@@ -48,7 +48,7 @@ export DEEPSEEK_API_KEY="your_api_key_here"
 ### 2. 运行应用
 
 ```bash
-streamlit run 06.ai_partner_4.py
+streamlit run ai_partner.py
 ```
 
 ### 3. 访问应用
